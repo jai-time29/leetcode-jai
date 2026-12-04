@@ -9,7 +9,7 @@ public:
             i++;
         }
         if(n%2==1 )return (n/2);
-        else if(n==1)return 0;
+        
         return -1;
     }
 };
